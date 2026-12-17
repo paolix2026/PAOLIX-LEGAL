@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAOLIX LEGAL | Centro de documentación</title>
+    <meta name="description" content="Centro oficial de documentación legal de las aplicaciones PAOLIX.">
+    <style>
+        :root {
+            --grafito: #17191d;
+            --panel: #22252b;
+            --cobre: #d49a70;
+            --texto: #f4f4f4;
+            --secundario: #b7bdc6;
+            --borde: #373b43;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--grafito);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 26px 6%;
+            border-bottom: 1px solid var(--borde);
+            background: #101216;
+        }
+
+        .marca {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: 5px;
+            color: var(--cobre);
+        }
+
+        .submarca {
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: var(--secundario);
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 55px 24px;
+        }
+
+        .etiqueta {
+            color: var(--cobre);
+            font-size: 12px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        p {
+            color: var(--secundario);
+        }
+
+        .introduccion {
+            max-width: 750px;
+            margin-bottom: 45px;
+        }
+
+        .tarjeta {
+            background: var(--panel);
+            border: 1px solid var(--borde);
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+
+        .estado {
+            display: inline-block;
+            padding: 6px 12px;
+            border: 1px solid var(--cobre);
+            color: var(--cobre);
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .documento {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--borde);
+        }
+
+        .documento:last-child {
+            border-bottom: none;
+        }
+
+        .pendiente {
+            display: block;
+            font-size: 12px;
+            color: var(--secundario);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid var(--borde);
+            color: var(--secundario);
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="marca">PAOLIX</div>
+    <div class="submarca">LEGAL CENTER</div>
+</header>
+
+<main>
+
+    <section class="introduccion">
+        <div class="etiqueta">PAOLIX SOFTWARE</div>
+
+        <h1>Centro de documentación legal</h1>
+
+        <p>
+            Espacio destinado a la consulta de políticas de privacidad,
+            términos de uso, seguridad de la información y documentación
+            oficial de las aplicaciones desarrolladas por PAOLIX.
+        </p>
+    </section>
+
+    <section class="tarjeta">
+
+        <div class="etiqueta">APLICACIONES</div>
+
+        <h2>MI BOLSILLO</h2>
+
+        <span class="estado">Documentación en preparación</span>
+
+        <p>
+            Aplicación de organización, administración y seguimiento
+            de las finanzas personales.
+        </p>
+
+        <div class="documento">
+            Política de privacidad
+            <span class="pendiente">Pendiente de publicación</span>
+        </div>
+
+        <div class="documento">
+            Términos y condiciones de uso
+            <span class="pendiente">Pendiente de publicación</span>
+        </div>
+
+        <div class="documento">
+            Aviso de responsabilidad financiera
+            <span class="pendiente">Pendiente de publicación</span>
+        </div>
+
+        <div class="documento">
+            Guía de seguridad de la información
+            <span class="pendiente">Pendiente de publicación</span>
+        </div>
+
+        <div class="documento">
+            Política de soporte y atención a usuarios
+            <span class="pendiente">Pendiente de publicación</span>
+        </div>
+
+    </section>
+
+    <section class="tarjeta">
+        <div class="etiqueta">ECOSISTEMA PAOLIX</div>
+
+        <h2>Próximas aplicaciones</h2>
+
+        <p>
+            La documentación legal de nuevas aplicaciones
+            será incorporada conforme a su proceso de liberación.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 PAOLIX. Todos los derechos reservados.
+    <br>
+    PAOLIX LEGAL | Centro de documentación
+</footer>
+
+</body>
+</html>
